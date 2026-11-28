@@ -1,0 +1,5 @@
+node_modules/
+.orca/
+# Test data — move outside the plugin folder before installing or publishing (plugin limit is 50 MiB / 2000 files)
+1.2.826.0.1.3680043.10.1561.357.1004.344/
+*.dcm

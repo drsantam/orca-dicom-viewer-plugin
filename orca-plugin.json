@@ -1,0 +1,27 @@
+{
+  "manifestVersion": 2,
+  "id": "dicom-metadata-plugin",
+  "name": "DICOM Metadata",
+  "version": "0.1.0",
+  "description": "Reads the DICOM metadata of .dcm files and shows it in a custom editor.",
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "execution": "sandboxed-ui",
+  "pluginApi": 1,
+  "contributes": {
+    "customEditors": [
+      {
+        "id": "dicom-metadata",
+        "title": "DICOM Metadata",
+        "extensions": [
+          ".dcm",
+          ".dicom"
+        ],
+        "contentKind": "bytes",
+        "entry": "editor/main.ts",
+        "frame": "isolated"
+      }
+    ]
+  }
+}
